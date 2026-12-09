@@ -78,7 +78,7 @@ Image-Encryption-Tool/
 
 🌐 Live Demo
 
-[Add your GitHub Pages website URL here]
+  https://pavanithaparthiban-ux.github.io/SCT_CS_Task-2/
 
 🔮 Future Enhancements
 
